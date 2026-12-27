@@ -61,7 +61,7 @@ github:chiina66/dsh-prompt-inject#v1.1.2
 
 ## 环境
 
-DeepSeek Harness `0.2.1` / `0.2.2` / `0.3.0-rc.4`（cordis 4.x），无额外依赖。
+DeepSeek Harness `0.2.1` / `0.2.2` / `0.3.0-rc.4` / `0.4.0-rc.1`（cordis 4.x），无额外依赖。
 
 宿主依赖都按可选方式加载：schema 优先用 `@deepseek-ai/schemastery`，解析不到时退回随包 `vendor/` 副本；
 工具定义优先用 `@deepseek-ai/dsh-tools` 的 `defineTool`，解析不到时用内置的等价构造器。
